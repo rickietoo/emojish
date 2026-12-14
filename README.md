@@ -34,3 +34,5 @@ Then run `/reload-skills` (or start a new session) in Hermes.
 ## License
 
 MIT
+
+![emojish intro](./intro.png)
