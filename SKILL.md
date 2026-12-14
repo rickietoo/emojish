@@ -1,10 +1,10 @@
 ---
-name: emoji9up
-description: "Use when /emoji9up is invoked. Convert text to pure emojis."
+name: emojish
+description: "Use when /emojish is invoked. Convert text to pure emojis."
 version: 1.0.0
 ---
 
-# Emoji9up — Text to Pure Emoji Translator
+# Emojish — Text to Pure Emoji Translator
 
 Convert any user-provided sentence or dialogue into pure emojis while preserving the original meaning, tone, sequence of actions, and intent (such as questions, negations, or comparisons).
 
@@ -22,5 +22,5 @@ Convert any user-provided sentence or dialogue into pure emojis while preserving
 
 ## Pitfalls
 
-- **Do not answer the input as a chat question**: For example, `/emoji9up Have you eaten yet?` must output `🍚🥢❓` (or `🍽️❓`), never an answer like "No, I haven't."
+- **Do not answer the input as a chat question**: For example, `/emojish Have you eaten yet?` must output `🍚🥢❓` (or `🍽️❓`), never an answer like "No, I haven't."
 - **Do not drop tone markers**: Always keep question marks (`❓`) or negation cues (`❌` / `🙅`) so the intent isn't flipped.
