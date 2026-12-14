@@ -7,13 +7,13 @@ A lightweight AI agent skill (compatible with **Hermes Agent**, **Claude Code**,
 Invoke `/emojish` followed by your text:
 
 ```text
-/emojish Have you moved house yet? Is it nice to live in? How does it feel?
+/emojish You're really nice, let's just be friends.
 ```
 
 Example output:
 
 ```text
-🚚📦➡️🏠❓ 🏡👍👎❓ 🤔💭😊❓
+😇👍 ➡️ 👫✅ ❤️❌
 ```
 
 ## Installation
